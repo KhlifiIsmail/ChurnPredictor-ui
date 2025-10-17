@@ -1,6 +1,6 @@
-'use client';
+"use client";
 
-import { motion } from 'framer-motion';
+import { motion } from "framer-motion";
 
 export default function MetabaseEmbed() {
   const metabaseUrl = process.env.NEXT_PUBLIC_METABASE_URL;
