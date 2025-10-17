@@ -4,7 +4,7 @@ export async function POST(request: NextRequest) {
   try {
     const body = await request.json();
     
-    const fastApiUrl = process.env.FASTAPI_URL || 'http://localhost:8000';
+    const fastApiUrl = process.env.FASTAPI_URL || 'http://127.0.0.1:8000';
     
     const response = await fetch(`${fastApiUrl}/predict`, {
       method: 'POST',
